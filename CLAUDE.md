@@ -27,7 +27,7 @@ These come from the owner and take priority over generic taste. If a request see
 - Body type is large (about 21 px on desktop). Do not shrink it.
 - One accent color (deep green). Plain white background; the owner rejected cream or off-white as an AI cliche. Dark palette follows the system setting, no toggle.
 - No intro sentence under page titles, and no colophon line in the footer. Pages open directly with content.
-- News items: one event per entry, never two in one line. Position changes are phrased as appointments or elections ("Appointed as...", "Elected as...").
+- News items: one event per entry, never two in one line. Several papers accepted to the same venue on the same day count as one event ("Two papers were accepted to ..."), written as plain text like other entries. Position changes are phrased as appointments or elections ("Appointed as...", "Elected as...").
 - Shared header and footer are duplicated in every page; when you change them, update all pages.
 - Update the "Last updated" line in the footer and `sitemap.xml` `lastmod` when content changes.
 - Preview locally with the `site` configuration in `.claude/launch.json` (python http.server on port 8734).
